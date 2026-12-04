@@ -74,7 +74,7 @@ Each non-domain project exposes a `Configuration.cs` with a `ConfigureXxx(this I
 
 ## Conventions
 
-- **Central management**: target framework, nullable, analyzers, and `<TargetFramework>net10.0</TargetFramework>` come from `Directory.Build.props`; all package versions are pinned in `Directory.Packages.props` (central package management — add new deps there, version-less `PackageReference` in the csproj).
+- **Central management**: target framework, nullable, analyzers, and `<TargetFramework>net11.0</TargetFramework>` come from `Directory.Build.props`; all package versions are pinned in `Directory.Packages.props` (central package management — add new deps there, version-less `PackageReference` in the csproj).
 - **Analyzers as gatekeepers**: Meziantou, SonarAnalyzer, and Roslynator run on build with `EnforceCodeStyleInBuild`. CI builds with `-warnaserror`. Suppress narrowly with `#pragma warning disable <id>` + matching restore when a rule genuinely doesn't apply (see the existing CA1031 catch-all suppression in `ClusterRefreshService` and the CA1822/S2325 static-method suppression on `ClusterGraphBuilder.Build`), rather than disabling globally.
 - **Tests**: xUnit v3, **bUnit** for Blazor component tests (`Kafdoc.WebTest`), **NSubstitute** for substitutes, **ArchUnitNET** for layering/naming rules (`Kafdoc.ArchitectureTest`), and **Testcontainers** for the secured-broker integration tests (`Kafdoc.InfrastructureTest`, needs a Docker daemon). Test method names are snake_case describing behavior (`Build_maps_write_acl_to_producer_edge`). `Kafdoc.ApplicationTest` uses substitutes and `FakeTimeProvider` for the refresh/snapshot services.
 

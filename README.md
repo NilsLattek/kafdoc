@@ -163,7 +163,7 @@ a background service refreshes it on a timer.
 
 ### Prerequisites
 
-- The [.NET 10 SDK](https://dotnet.microsoft.com/download).
+- The [.NET 11 SDK](https://dotnet.microsoft.com/download).
 - A reachable, SCRAM-secured Kafka cluster. The devcontainer in this repo starts one
   automatically (`kafka:9092`, admin user `admin` / `admin-secret`).
 
