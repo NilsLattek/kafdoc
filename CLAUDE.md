@@ -53,10 +53,6 @@ dotnet test --no-restore test/Kafdoc.InfrastructureTest
         - `<MethodName>_<Conditions>_<AssertedOutcome>` for test methods (never `Async` suffix)
         - Arrange, Act, Assert pattern (comment each section in method)
 
-## Versioning
-
-Do not perform any git actions! I will review the code and perform git actions myself.
-
 ## Architecture
 
 This solution follows the domain driven design (DDD) architecture principles.
