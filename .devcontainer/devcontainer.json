@@ -7,7 +7,6 @@
   "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
   // Features to add to the dev container. More info: https://containers.dev/features.
   "features": {
-    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {},
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
       "dockerDashComposeVersion": "none",
       "installDockerBuildx": false,
